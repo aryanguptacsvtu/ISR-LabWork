@@ -1,0 +1,9 @@
+numpy
+matplotlib
+pygame
+opencv-python
+torch
+SpeechRecognition
+pyttsx3
+networkx
+Pillow
