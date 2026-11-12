@@ -10,15 +10,15 @@ control through standalone scripts and Jupyter notebooks.
 | Experiment | Focus |
 | --- | --- |
 | [EXP1](./EXP1/) | Path planning and graph-based navigation |
-| [EXP2](./EXP2/) | Pygame-based simulation |
-| [EXP3](./EXP3/) | NumPy-based numerical visualization |
-| [EXP4](./EXP4/) | Randomized simulation and visualization |
-| [EXP5](./EXP5/) | Computer vision with OpenCV |
-| [EXP6](./EXP6/) | Speech recognition and text-to-speech |
-| [EXP7](./EXP7/) | Image processing with OpenCV |
-| [EXP8](./EXP8/) | PyTorch neural-network simulation |
-| [EXP9](./EXP9/) | Numerical visualization with NumPy and Matplotlib |
-| [EXP10](./EXP10/) | Pygame-based simulation |
+| [EXP2](./EXP2/) | PID Control|
+| [EXP3](./EXP3/) | 1D EKF SLAM |
+| [EXP4](./EXP4/) | Robot Navigation (Q-learning) |
+| [EXP5](./EXP5/) | Object Detection using OpenCV |
+| [EXP6](./EXP6/) | Voice Command Recognition |
+| [EXP7](./EXP7/) | Gesture Rcognition using OpenCV |
+| [EXP8](./EXP8/) | Neural Network-based Robot Control |
+| [EXP9](./EXP9/) | 1D Robot Localization |
+| [EXP10](./EXP10/) | Robot Soccer Simulation |
 
 ## Tools and techniques
 
@@ -88,15 +88,15 @@ Then open a notebook under `EXP1/` or `EXP5/`.
 ```text
 ISR-LabWork/
 ├── EXP1/                    # Path planning and notebook experiments
-├── EXP2/                    # Pygame simulation
-├── EXP3/                    # Numerical visualization
-├── EXP4/                    # Randomized simulation
-├── EXP5/                    # Computer vision and notebook experiments
-├── EXP6/                    # Speech interaction
-├── EXP7/                    # OpenCV image processing
-├── EXP8/                    # PyTorch simulation
-├── EXP9/                    # Numerical visualization
-├── EXP10/                   # Pygame simulation
+├── EXP2/                    # PID Control
+├── EXP3/                    # 1D EKF SLAM
+├── EXP4/                    # Robot Navigation (Q-learning)
+├── EXP5/                    # Object Detection using OpenCV
+├── EXP6/                    # Voice Command Recognition
+├── EXP7/                    # Gesture Rcognition using OpenCV
+├── EXP8/                    # Neural Network-based Robot Control
+├── EXP9/                    # 1D Robot Localization
+├── EXP10/                   # Robot Soccer Simulation
 ├── requirements.txt         # Python dependencies
 └── README.md
 ```
